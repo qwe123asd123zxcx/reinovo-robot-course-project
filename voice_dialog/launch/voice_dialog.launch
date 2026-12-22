@@ -1,0 +1,11 @@
+<launch>
+  <!-- 离线唤醒词“元宝”检测 -->
+  <include file="$(find awake)/launch/awake.launch"/>
+  <!-- AIUI 中文语音识别 + 云端闲聊语义 -->
+  <include file="$(find ifly_package)/launch/aiui_semantic.launch"/>
+  <!-- 中文语音合成 -->
+  <include file="$(find speech_synthesis)/launch/speech_synthesis.launch"/>
+  <!-- 对话主节点 -->
+  <node pkg="voice_dialog" type="dialog_node.py" name="voice_dialog"
+        output="screen"/>
+</launch>

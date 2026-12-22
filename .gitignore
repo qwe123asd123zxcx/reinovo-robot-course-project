@@ -1,0 +1,29 @@
+# Python 缓存
+__pycache__/
+*.py[cod]
+*.pyo
+
+# 个人人脸照片（隐私，不入库）
+robot_face_recognition/face_data/*
+!robot_face_recognition/face_data/.gitkeep
+
+# 训练/运行时生成的模型与特征缓存
+robot_face_recognition/models/*
+!robot_face_recognition/models/.gitkeep
+
+# 机器人上使用的 OpenCV 4.2 二进制与 wheel（体积大，不入库）
+robot_face_recognition/third_party/
+
+# 运行截图
+robot_face_recognition/captures/*
+!robot_face_recognition/captures/.gitkeep
+
+# 日志与临时文件
+*.log
+*.pid
+
+# 操作系统与编辑器
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
